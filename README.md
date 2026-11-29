@@ -1,4 +1,4 @@
-Local-Food-Menu-Display
+Local-Food-Vendors-Menu-Display
 
 Project Summary
 
