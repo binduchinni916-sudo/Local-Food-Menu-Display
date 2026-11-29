@@ -8,7 +8,7 @@ The system aims to make it easier for small food vendors to share their menus di
 
 This project focuses on supporting small vendors through a digital platform without requiring complicated technology.
 
-Team members
+Team members:
 1.Harshitha K S
 2.Spandana M N
 3.Bindu K B
